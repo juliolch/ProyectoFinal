@@ -1,0 +1,19 @@
+<h1>membrasia</h1>
+{{membresias}}
+
+{% for membresia in membresias %}
+
+<h1>{{membresia.nombre}}</h1>
+
+{% for nivel in niveles %}
+
+{% if nivel.Membresia_ID_id == membresia.id %}
+<h2>Nivel: {{nivel.Indice}}</h2>
+<p>{{nivel.Monto_minimo}}</p>
+<p>{{nivel.Monto_maximo}}</p>
+<p>{{nivel.Comision}}</p>
+{% endif %}
+
+{% endfor %}
+
+{% endfor %}
